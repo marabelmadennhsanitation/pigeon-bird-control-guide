@@ -43,3 +43,9 @@
 [English pigeon and bird deterrence assessment](https://maribsanitation.wordpress.com/en/pigeon-and-bird-deterrence/) · [أدلة مكافحة الآفات](https://github.com/marabelmadennhsanitation/pest-control-services)
 
 لا تفترض وجود فرع محلي أو توافر كل طريقة علاج في كل منطقة؛ نسّق طلب المعاينة بالموعد والنطاق المناسب. لا تنشر عناوين العملاء أو صوراً تكشف هويتهم في Issues.
+
+
+## مواد توعوية مرتبطة | Related educational posts
+
+- [Reddit — إبعاد الحمام والطيور: حماية الشرفات والأسطح دون إيذاء](https://www.reddit.com/r/u_maribsanitation1/comments/1yuhsby/)
+- [Instagram — تحديد مواضع وقوف الحمام قرب المكيف في دبي](https://www.instagram.com/p/DgWR9T8qAau/)
