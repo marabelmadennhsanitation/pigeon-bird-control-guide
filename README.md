@@ -49,3 +49,18 @@
 
 - [Reddit — إبعاد الحمام والطيور: حماية الشرفات والأسطح دون إيذاء](https://www.reddit.com/r/u_maribsanitation1/comments/1yuhsby/)
 - [Instagram — تحديد مواضع وقوف الحمام قرب المكيف في دبي](https://www.instagram.com/p/DgWR9T8qAau/)
+- [Instagram — مكافحة الحمام في دبي](https://www.instagram.com/p/DhTn1FMF4cv/)
+- [Bluesky — مادة توعوية حول مكافحة الحمام](https://bsky.app/profile/maribsanitation1.bsky.social/post/3n5ejz6pfaz24)
+
+## فهرس التوثيق الموسع | Extended documentation
+
+[**الواجهة التعليمية المصورة**](https://marabelmadennhsanitation.github.io/pigeon-bird-control-guide/) — قائمة ملاحظات محلية، رسم توضيحي، صور WebP للملاحظة والوقاية ومقارنة الحالات.
+
+- [SUBSERVICES.md — سبع حالات لرصد الحمام وحماية المباني](SUBSERVICES.md)
+- [AREA-DIRECTORY.md — دليل الإمارات السبع وست صفحات أحياء متخصصة ومراجع أوسع](AREA-DIRECTORY.md)
+- [SUPPORT-ARTICLES.md — أربع قراءات إرشادية ومقالات دعم رسمية وسجل ملاحظة محلي](SUPPORT-ARTICLES.md)
+- [خريطة الموقع XML](https://marabelmadennhsanitation.github.io/pigeon-bird-control-guide/sitemap.xml)
+
+![صورة توضيحية لحمامتين على حافة خرسانية لسطح مبنى](https://maribsanitation.wordpress.com/wp-content/uploads/2026/11/pigeon-roof-parapet-inspection.webp?w=800)
+
+*صورة توضيحية للتثقيف، وليست توثيقاً لزيارة ميدانية أو مخطط تركيب.*
