@@ -64,3 +64,16 @@
 ![صورة توضيحية لحمامتين على حافة خرسانية لسطح مبنى](https://maribsanitation.wordpress.com/wp-content/uploads/2026/11/pigeon-roof-parapet-inspection.webp?w=800)
 
 *صورة توضيحية للتثقيف، وليست توثيقاً لزيارة ميدانية أو مخطط تركيب.*
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [YouTube — مكافحة الحمام والطيور في الشارقة](https://www.youtube.com/watch?v=nfSHWAvTNkE)
+- [YouTube — مكافحة الحمام في دبي](https://www.youtube.com/watch?v=8giiyhEAtwI)
+- [YouTube — الوقاية من تعشيش الحمام في رأس الخيمة](https://www.youtube.com/watch?v=TG-7j7yf5bI)
+- [TikTok — شبك الحماية المناسب لشرفات الشارقة](https://www.tiktok.com/@marab_elmadennh_ph/video/7725022401397902613)
+- [TikTok — الوقاية حول شرفات ومكيفات دبي](https://www.tiktok.com/@marab_elmadennh_ph/video/7725022836334546196)
+- [TikTok — تقييم مواضع الوقوف والأعشاش في رأس الخيمة](https://www.tiktok.com/@marab_elmadennh_ph/video/7725023281798991125)
+- [TikTok — إبعاد الحمام والطيور في رأس الخيمة: المعاينة أولًا](https://www.tiktok.com/@marab_elmadennh_ph/video/7722878450406608149)
